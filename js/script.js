@@ -46,9 +46,9 @@ const projects = [
             "CSS"
         ],
         github:
-            "git@github.com:Tshepotleane/Job-Application-Tracker.git",
+            "https://github.com/Tshepotleane/Job-Application-Tracker",
         demo:
-            ""
+            "https://job-application-tracker-ai1w.onrender.com"
     },
 
     {
